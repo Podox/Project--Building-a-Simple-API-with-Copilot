@@ -1,0 +1,53 @@
+### 
+GET http://localhost:8080/api/users
+Authorization: Bearer valid-token
+
+### 
+GET http://localhost:8080/api/users/1
+Authorization: Bearer valid-token
+
+### 
+POST http://localhost:8080/api/users
+Content-Type: application/json
+Authorization: Bearer valid-token
+
+{
+  "name": "John Doe",
+  "email": "john.doe@example.com"
+}
+
+### 
+PUT http://localhost:8080/api/users/1
+Content-Type: application/json
+Authorization: Bearer valid-token
+
+{
+  "name": "Jane Doe",
+  "email": "jane.doe@example.com"
+}
+
+### 
+DELETE http://localhost:8080/api/users/1
+Authorization: Bearer valid-token
+
+### 
+POST http://localhost:8080/api/users
+Content-Type: application/json
+Authorization: Bearer valid-token
+
+{
+  "name": "John Bob",
+  "email": "john.doe"
+}
+
+###     
+GET http://localhost:8080/api/users/-110
+Authorization: Bearer valid-token
+
+### 
+GET http://localhost:8080/api/test-exception
+Authorization: Bearer valid-token
+
+### 
+GET http://localhost:8080/api/users
+Authorization: Bearer invalid-token
